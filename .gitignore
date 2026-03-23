@@ -1,0 +1,5 @@
+.vita_session.json
+vita_incidents.json
+vita_report_*.md
+__pycache__/
+*.pyc
